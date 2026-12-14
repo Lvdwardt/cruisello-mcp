@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cruisello": {
+      "type": "http",
+      "url": "https://cruisello.com/mcp"
+    }
+  }
+}
