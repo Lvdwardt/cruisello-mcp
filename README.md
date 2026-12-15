@@ -1,3 +1,5 @@
+<img src="icon.png" alt="Cruisello" width="96" align="right">
+
 # Cruisello MCP server
 
 [![Listed on Glama](https://img.shields.io/badge/Glama-listed-blue)](https://glama.ai/mcp/connectors/com.cruisello/pilotfish)
