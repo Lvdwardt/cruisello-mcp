@@ -75,3 +75,7 @@ Ocean cruises only: no river cruises, flights or hotels. Up to four guests per c
 ## Feedback
 
 Use the `send_feedback` tool, or open an issue in this repo.
+
+## License
+
+The text and config in this repo are under the [MIT License](LICENSE). The Cruisello name and logo are not, and neither is the hosted server or its data.
