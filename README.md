@@ -1,5 +1,7 @@
 # Cruisello MCP server
 
+[![Listed on Glama](https://img.shields.io/badge/Glama-listed-blue)](https://glama.ai/mcp/connectors/com.cruisello/pilotfish)
+
 Search and compare ocean cruise prices from an AI assistant. Cruisello covers 29,000+ upcoming sailings across 18 cruise lines, including Royal Caribbean, MSC, Carnival, Norwegian, Princess, Celebrity, Costa, AIDA, Holland America, Disney and Virgin Voyages. Fares are checked daily, and every result says when its fare was last checked.
 
 This repo holds the listing and setup instructions only. The server is hosted by Cruisello, so there's nothing to install or run.
@@ -7,6 +9,7 @@ This repo holds the listing and setup instructions only. The server is hosted by
 - Endpoint: `https://cruisello.com/mcp` (streamable HTTP)
 - Auth: none for the public tools. Optional OAuth 2.1 sign-in adds account tools.
 - Registry: `com.cruisello/pilotfish` in the [official MCP Registry](https://registry.modelcontextprotocol.io)
+- Glama: [com.cruisello/pilotfish](https://glama.ai/mcp/connectors/com.cruisello/pilotfish)
 - Docs: [cruisello.com/mcp](https://cruisello.com/mcp)
 
 ## Connect
