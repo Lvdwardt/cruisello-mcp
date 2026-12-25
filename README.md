@@ -4,7 +4,7 @@
 
 [![Listed on Glama](https://img.shields.io/badge/Glama-listed-blue)](https://glama.ai/mcp/connectors/com.cruisello/pilotfish)
 
-Search and compare ocean cruise prices from an AI assistant. Cruisello covers 29,000+ upcoming sailings across 18 cruise lines, including Royal Caribbean, MSC, Carnival, Norwegian, Princess, Celebrity, Costa, AIDA, Holland America, Disney and Virgin Voyages. Fares are checked daily, and every result says when its fare was last checked.
+Search and compare ocean cruise prices from an AI assistant. Cruisello covers more than 30,000 upcoming sailings across more than 20 cruise lines, including Royal Caribbean, MSC, Carnival, Norwegian, Princess, Celebrity, Costa, AIDA, Holland America, Disney and Virgin Voyages. Fares are checked daily, and every result says when its fare was last checked.
 
 This repo holds the listing and setup instructions only. The server is hosted by Cruisello, so there's nothing to install or run.
 
@@ -61,16 +61,16 @@ Add a custom connector with the URL `https://cruisello.com/mcp`.
 | `compare_ships` | Up to four ships: size, age, restaurants, activities |
 | `compare_cruise_lines` | Up to four lines with Cruisello's line rating |
 | `get_port_guide` | A day in one cruise port: where the ship docks, getting ashore, day trips |
-| `get_port_calls` | Which ships call at a port on a date or in a window |
+| `get_port_calls` | Which ships call at one or more ports on a date or in a window |
 | `get_entry_requirements` | Visa and ETA rules per country a cruise visits, for one passport |
 | `list_search_options` | Valid regions, lines and departure ports for `search_cruises` |
 | `send_feedback` | Report a missing capability or a tool that misled you |
 
-All public tools are read-only. Signing in adds saved cruises, price alerts and non-binding booking requests. No tool takes payment details.
+All public tools are read-only, except `send_feedback`, which sends us your message. Signing in adds saved cruises, price alerts, past cruises, account settings and non-binding booking requests (US residents only). No tool takes payment details.
 
 ## Limits
 
-Ocean cruises only: no river cruises, flights or hotels. Up to four guests per cabin. Prices are in euros or US dollars and can change before you book. Answers are in English or German.
+Ocean cruises only: no river cruises, flights or hotels. Up to four guests per cabin. Prices are in euros, US dollars or British pounds and can change before you book. Answers are in English or German.
 
 ## Feedback
 
