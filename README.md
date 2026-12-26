@@ -3,6 +3,7 @@
 # Cruisello MCP server
 
 [![Listed on Glama](https://img.shields.io/badge/Glama-listed-blue)](https://glama.ai/mcp/connectors/com.cruisello/pilotfish)
+[![M8ven Score](https://m8ven.ai/badge/mcp/lvdwardt-cruisello-mcp-dasx34?v=1c383c6b4b74631da4991d188ecb2bde)](https://m8ven.ai/mcp/lvdwardt-cruisello-mcp-dasx34?s=readme)
 
 Search and compare ocean cruise prices from an AI assistant. Cruisello covers more than 30,000 upcoming sailings across more than 20 cruise lines, including Royal Caribbean, MSC, Carnival, Norwegian, Princess, Celebrity, Costa, AIDA, Holland America, Disney and Virgin Voyages. Fares are checked daily, and every result says when its fare was last checked.
 
